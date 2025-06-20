@@ -1,0 +1,22 @@
+# Ignore Python cache and virtual environments
+__pycache__/
+venv/
+*.pyc
+
+# Ignore OS-specific files
+.DS_Store
+
+# Ignore IDE and editor directories
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Ignore data files
+input_fl_12477
+
+# Ignore output files
+*.log
+*.csv
+*.png
+*.npz
+train/ 
